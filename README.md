@@ -54,6 +54,3 @@ print("Path to dataset files:", path)
 ## Author
    HARSH KUMAR VERMA
    https://linkedin.com/in/harsh121996/
-   
-<img width="513" height="21" alt="image" src="https://github.com/user-attachments/assets/2b86765f-ec06-4653-950e-7324cc888c19" />
-)
