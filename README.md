@@ -3,6 +3,9 @@
    This Power BI dashboard provides an analytical overview of Disney+ Hotstar shows and movies. It visualizes the distribution ko total content, genres, release yearss, ratings, and 
    directors, helping users understand content trends and platform compostiion at a glance.
 
+## Dashboard Preview
+   ![Disney+ Hotstar Dashboard](image/Screenshot(210).png
+
 ## Objective
    The main objective of this project is to analyze Disney+ Hotstar's content library to identify patterns in movie vs TV show distribution, release trends, and audience ratings. The goal
    is to deliver insights that support better  content management and strategic decisions.
