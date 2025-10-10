@@ -4,7 +4,8 @@
    directors, helping users understand content trends and platform compostiion at a glance.
 
 ## Dashboard Preview
-   ![Disney+ Hotstar Dashboard](image/Screenshot(210).png
+
+   <img width="1048" height="603" alt="Image" src="https://github.com/user-attachments/assets/a863c0cf-7c56-4f11-bf3d-262c4fc47c2f" />
 
 ## Objective
    The main objective of this project is to analyze Disney+ Hotstar's content library to identify patterns in movie vs TV show distribution, release trends, and audience ratings. The goal
